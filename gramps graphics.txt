@@ -1,0 +1,93 @@
+<!Doctype html>
+<html lang="en">
+<head>
+	<meta charset="UTP">
+	<meta name="viewport"
+content="width=device-width, initial-scale=1.0>
+	<title>Gramps Graphics</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+	<!--NAVBAR-->
+	<nav>
+		<h2>Gramps Graphics</h2>
+		<ul>
+			<li><a href="#home">Home</a></li>
+			<li><a href="#about">About</a></li>
+			<li><a href="#services">Services</a></li>
+			<li><a href="#contact">Contact</a></li>
+		</ul>
+	</nav>
+	<!--HOME-->
+	<section id="home class="home">
+	<img src="W:\photos\gramps logo png.png" alt=gramps graphics logo class="logo">
+	<h1>Your Design Partner<h1>
+	<p>Clean and professional design for your business</p>
+	</section>
+
+	<!-- ABOUT-->
+	<section id="About">
+		<h2>About Us</h1>
+		<p>Gramps Graphics provides creative and high-quality designs to help your business grow and stand out.</p>
+	</section>
+
+	<!-- SERVICES -->
+	<section id="services">
+		<h2>Our Services</h2>
+		<div class="services-box">
+			<!--LOGO DESIGN-->
+			<div class="card">
+				<h3>Logo design<h3>
+				<div class="image-row">
+					<img src="W:\photos\logistics.png">
+					<img src="W:\photos\Untitled-1.png">
+					<img src="W:\photos\gramps logo png.png>
+				</div>
+			</div>
+			<!--POSTERS-->
+			<div class="card">
+				<h3>Posters Design<h3>
+				<div class="image-row">
+					<img src="W:\photos\logout.jpg>
+					<img src="W:\photos\super market.jpg">
+					<img src="W:\photos\salon.jpg>
+				</div>
+			</div>
+			<!--BUSINESS CARD-->
+			<div class="card">
+				<h3>Business Card Design</h3>
+					<img src="W:\photos\cargo card.jpg">
+					<img src="W:\photos\business card11.jpg">
+				</div>
+			</div>
+			<!--FLYERS-->
+			<div class="card">
+				<h3>Flyers Design<h3>
+					<img src="W:\photos\shoes sp1.jpg">
+					<img src="W:\photos\online.jpg">
+					<img src="W:\photos\agr farm.jpg">
+				</div>
+			</div>
+			<div class="card">Social Media Design</div>
+			<div class="card">Certificate Design</div>
+			<div class="card">Invitation Card Design</div>
+			<div class="card">Brochure Design</div>
+			<div class="card">Menu Design</div>
+			<div class="card">Bunner design</div>
+		</div>
+	</section>
+
+	<!--CONTACT-->
+	<section id="contact">
+		<h2>Contant Us</h2>
+		<p>Email : gramps graphics@gmail.com</p>
+		<p>Phone : 265889791639</p>
+	</section>
+	
+	<footer>
+		<p> 2026 Gramps Graphics</p>
+	</footer>
+
+	</body>
+	</hmtl>
+	
